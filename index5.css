@@ -1,0 +1,30 @@
+*{
+    max-width: 0;
+    padding: 0;
+}
+
+body{
+    min-height: 100vh;
+    font-family: sans-serif;
+    background-color: darkturquoise;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    text-align: center;
+    flex-direction: column;
+}
+
+#header{
+
+}
+
+.blog{
+    width: 80%;
+    margin: auto;
+    text-align: center;
+    background-color: whitesmoke;
+    border: 1px solid gray;
+    border-radius: 5px;
+    padding: 20px;
+}

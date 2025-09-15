@@ -1,0 +1,113 @@
+/* input{
+    font-size: large;
+    padding: 10px;
+    outline:red;
+}
+
+input:focus{
+    background-color: whitesmoke;
+} */
+
+/* #cont{
+    width: 300px;
+    height: 300px;
+    background-color: beige;
+}
+
+#cont:hover{
+    background-color: rgb(255, 158, 40);
+    /* width: 310px;
+    height: 310px; */
+    /* border-radius: 50%;
+    transition: 2s ease-in-out;
+} */
+
+/* button{
+    padding: 10px;
+    font-size: 30px;
+    background-color: transparent;
+    border: orange;
+    color: orangered;
+    border: 1px solid orangered;
+}
+
+button:hover{
+    background-color: red;
+    color: white;
+    border-radius: 30%;
+    transition: 2s ease-in-out;
+}
+
+a{
+    font-size: 30px;
+}
+
+a:link{
+    color: red;
+}
+
+a:visited{
+    color: green;
+}
+
+a:hover{
+    color: yellow;
+}
+
+a:active{
+    color: aqua;
+}  */
+  
+/* li:nth-child(2n+1){
+    background-color: yellow;
+}
+
+li:nth-child(2n){
+    background-color: yellowgreen;
+}
+
+td{
+    background-color: yellow;
+}
+td:empty{
+    background-color: rgb(204, 93, 93);
+}
+
+p:hover::before{
+    border: 1px solid rebeccapurple;
+    width: 300px;
+    margin-right:3px;
+    display: inline-block; 
+} */
+
+#box{
+    height: 20px;
+    width: 100%;
+    background-color: aquamarine;
+    position: sticky;
+    top: 0;
+}
+/* 
+#box2{
+    height: 200px;
+    width: 200px;
+    background-color: rgb(36, 156, 156);
+    position: absolute;
+    top: 0; right: 0;
+} */
+
+
+input{
+    width: 300px;
+    height: 50px;
+    color: blueviolet;
+    font-size: x-large;
+    border: 2px solid palevioletred;
+    
+}
+
+input:hover{
+    border-radius: 30px;
+    transition: 1s ease-in-out;
+    border: 2px solid rgb(255, 8, 255);
+}

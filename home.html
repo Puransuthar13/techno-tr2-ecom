@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <style>
+  * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+
+  body { 
+    background: #ffffff; 
+    color: #333; 
+    line-height: 1.6; 
+  }
+
+  header {
+    background: #333;
+    color: #fff;
+    padding: 25px 0;
+    text-align: center;
+  }
+
+  header h1 { font-size: 2rem; margin-bottom: 8px; }
+  header p { font-size: 1rem; color: #ddd; }
+
+  nav {
+    display: flex;
+    justify-content: center;
+    background: #555;
+  }
+
+  nav a {
+    color: #fff;
+    text-decoration: none;
+    padding: 12px 18px;
+    display: block;
+  }
+
+  nav a:hover { background: #444; }
+
+  section {
+    padding: 40px 20px;
+    max-width: 900px;
+    margin: auto;
+  }
+
+  h2 { 
+    text-align: center; 
+    margin-bottom: 20px; 
+    font-size: 1.5rem;
+  }
+
+  .skills, .projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+  }
+
+  .card {
+    background: #f9f9f9;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    text-align: center;
+  }
+
+  footer {
+    text-align: center;
+    padding: 15px;
+    background: #333;
+    color: #fff;
+    margin-top: 20px;
+    font-size: 0.9rem;
+  }
+
+  .contact a {
+    display: inline-block;
+    margin: 8px;
+    text-decoration: none;
+    color: #fff;
+    background: #0077b5;
+    padding: 8px 14px;
+    border-radius: 4px;
+    font-size: 0.9rem;
+  }
+
+  .contact a.github { background: #333; }
+  .contact a:hover { opacity: 0.9; }
+</style>
+
+</head>
+<body>
+
+  <header>
+    <h1>PURAN SUTHAR</h1>
+    <p>Web Developer | Designer | Programmer</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hello! I am a passionate developer who loves building clean and modern websites. This is a portfolio template where you can add your own details.</p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="card">HTML</div>
+      <div class="card">CSS</div>
+      <div class="card">JavaScript</div>
+      <div class="card">C / C++</div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>Project 1</h3>
+        <p>Description of your project goes here.</p>
+      </div>
+      <div class="card">
+        <h3>Project 2</h3>
+        <p>Description of your project goes here.</p>
+      </div>
+      <div class="card">
+        <h3>Project 3</h3>
+        <p>Description of your project goes here.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="contact" style="text-align:center;">
+      <a href="https://www.linkedin.com" target="_blank">LinkedIn</a>
+      <a href="https://github.com" class="github" target="_blank">GitHub</a>
+      <a href="mailto:youremail@example.com">Email</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Puran Suthar | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
